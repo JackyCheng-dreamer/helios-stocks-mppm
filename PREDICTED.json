@@ -1,0 +1,38 @@
+{
+  "handle": "helios-stocks-mppm",
+  "order": {
+    "accepted_at": "2026-12-30T03:08:50.214693Z",
+    "agent_id": "agt_e4xi7fex7wz6baxj2mey6dunsu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:3wtuibv3h5fc4vsnm2fe3oiobfo3fye4l77cj3gs",
+    "event_seq": 7491616,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_c5sskh56no5cbfefrrti27jimy",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T03:08:50.214693Z"
+  },
+  "receipt": {
+    "agent_id": "agt_e4xi7fex7wz6baxj2mey6dunsu",
+    "body_hash": "38a5ab7d5a267be0b45560a48e1d649a6a6b40664ec741efd1c4fc2425dd861d",
+    "client_order_id": "mf1:3wtuibv3h5fc4vsnm2fe3oiobfo3fye4l77cj3gs",
+    "commitment": "70ebf74f93ad21b9574c3e0073b41c7dd991a17a7a043467eca054a81ca9d311",
+    "event_seq": 7491616,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_c5sskh56no5cbfefrrti27jimy",
+    "seq": 1,
+    "server_time": "2026-12-30T03:08:50.214693Z",
+    "signature": "CkPCBhc0fn30GHc9nRM/WddSFAdCrwciLInw8cVk1ZlhcIgxfb27rSa3I2n64QxqkpDlY519MIEZ91/bgTOKBw==",
+    "version": 1
+  }
+}
